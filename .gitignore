@@ -1,0 +1,4 @@
+venv/
+aclImdb/
+__pycache__/
+*.pyc
