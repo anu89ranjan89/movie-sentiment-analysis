@@ -4,6 +4,12 @@
 
 This project uses Natural Language Processing (NLP) and Machine Learning to classify movie reviews as Positive or Negative.
 
+## Live Demo
+
+https://movie-sentiment-analysis-5xrodavxjyaorgooaklua3.streamlit.app/
+
+
+
 ## Features
 
 * IMDb Movie Review Dataset
